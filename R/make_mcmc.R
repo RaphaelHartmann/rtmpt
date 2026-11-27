@@ -73,7 +73,7 @@ labelnames <- function(data_info) {
   }
   index <- index + R
   ## gamma'
-  for (s in 1:S) label <- c(label, paste0("gamma_prime", if(R>1) paste0("_R", (1:2)-1), "[", s-1, "]"))
+  for (s in 1:S) label <- c(label, paste0("gamma_prime", if(R>1) paste0("_R", (1:R)-1), "[", s-1, "]"))
   index <- index + (S*R)
   ## sigma square per participant
   for (s in 1:S) label[index+s] <- paste0("sigma_square[", s-1, "]")
